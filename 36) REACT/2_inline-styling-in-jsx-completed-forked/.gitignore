@@ -1,0 +1,20 @@
+# Dependencies
+/node_modules/
+
+# Build output and test coverage
+/build/
+/coverage/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# macOS files
+.DS_Store
