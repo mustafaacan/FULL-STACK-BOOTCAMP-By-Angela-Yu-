@@ -148,5 +148,11 @@ export default Products;
 
 CAUTION: Using Div element for multiple tags is essential. Use the div element as can as we on JSX structures.
 
+<div>
+ <Component1 />
+ <Component2 />
+ <Component3 />
+</div>
+
 
 
